@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Reading Experiments Gallery | Marc Watkins</title>
+  <meta name="description" content="An interactive gallery of AI-generated reading experiments curated by Marc Watkins.">
+  <meta name="author" content="Marc Watkins">
+  <meta property="og:title" content="AI Reading Experiments Gallery">
+  <meta property="og:description" content="Explore AI-generated reading experiments, synthesis maps, and reading-friction activities.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#experiments">Skip to experiments</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="AI Reading Experiments Gallery home">
+      <span class="brand-mark" aria-hidden="true">RW</span>
+      <span>
+        <strong>Reading Experiments</strong>
+        <small>AI-generated activity gallery</small>
+      </span>
+    </a>
+
+    <nav class="top-nav" aria-label="Page navigation">
+      <a href="#experiments">Experiments</a>
+      <a href="#viewer">Viewer</a>
+      <a href="#feedback">Feedback</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Interactive collection</p>
+        <h1 id="page-title">AI reading experiments for synthesis, friction, and reflective interpretation.</h1>
+        <p class="lede">Browse the activities as a focused gallery, open each experiment in a full window, or use the viewer to compare how different AI systems imagine reading work.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#experiments">Browse tiles</a>
+          <a class="secondary-action" href="#feedback">Send feedback</a>
+        </div>
+      </div>
+
+      <aside class="disclosure-panel" aria-labelledby="disclosure-title">
+        <span class="ai-label">Transparent AI disclosure</span>
+        <h2 id="disclosure-title">Created with AI assistance and human direction.</h2>
+        <p>This gallery hosts AI-generated reading experiments curated, reviewed, and attributed to <strong>Marc Watkins</strong>. The activities are shared as exploratory teaching and learning artifacts, not as neutral or final claims about reading.</p>
+      </aside>
+    </section>
+
+    <section class="control-strip" aria-label="Gallery filters and stats">
+      <div>
+        <span class="mini-label">View mode</span>
+        <div class="segmented" role="group" aria-label="Filter experiments">
+          <button type="button" class="filter-button active" data-filter="all">All</button>
+          <button type="button" class="filter-button" data-filter="synthesis">Synthesis</button>
+          <button type="button" class="filter-button" data-filter="friction">Friction</button>
+        </div>
+      </div>
+      <div class="stat-row" aria-label="Collection summary">
+        <span><strong>4</strong> activities</span>
+        <span><strong>3</strong> synthesis maps</span>
+        <span><strong>1</strong> reading tracker</span>
+      </div>
+    </section>
+
+    <section class="experiment-grid" id="experiments" aria-label="Reading experiment tiles">
+      <article class="experiment-card selected" data-id="claude" data-category="synthesis" style="--accent:#c94f4f; --wash:#fff1ef;">
+        <button type="button" class="tile-button" aria-pressed="true">
+          <span class="card-topline">
+            <span>Synthesis map</span>
+            <span>Claude 5 Mythos</span>
+          </span>
+          <span class="tile-visual" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+          <strong>Synthesis Connection Chart</strong>
+          <span class="card-copy">A model-generated chart for tracing relationships among ideas, sources, claims, and conceptual patterns.</span>
+        </button>
+        <div class="card-actions">
+          <a href="https://mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Claude-5-Mythos-/" target="_blank" rel="noopener">Open full page</a>
+          <button type="button" data-view="claude">Preview here</button>
+        </div>
+      </article>
+
+      <article class="experiment-card" data-id="codex" data-category="synthesis" style="--accent:#2f7d6d; --wash:#eef9f4;">
+        <button type="button" class="tile-button" aria-pressed="false">
+          <span class="card-topline">
+            <span>Synthesis map</span>
+            <span>Codex GPT-5.5</span>
+          </span>
+          <span class="tile-visual constellation" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+          <strong>Synthesis Connection Chart</strong>
+          <span class="card-copy">A comparison-ready experiment in how AI can organize interpretive connections for readers.</span>
+        </button>
+        <div class="card-actions">
+          <a href="https://mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Codex-GPT-5.5-/" target="_blank" rel="noopener">Open full page</a>
+          <button type="button" data-view="codex">Preview here</button>
+        </div>
+      </article>
+
+      <article class="experiment-card" data-id="gemini" data-category="synthesis" style="--accent:#5367c9; --wash:#f0f3ff;">
+        <button type="button" class="tile-button" aria-pressed="false">
+          <span class="card-topline">
+            <span>Synthesis map</span>
+            <span>Gemini 3.1 Pro</span>
+          </span>
+          <span class="tile-visual lattice" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+          <strong>Synthesis Connection Chart</strong>
+          <span class="card-copy">A model-specific take on synthesis as a visible structure of reading, inference, and relation-making.</span>
+        </button>
+        <div class="card-actions">
+          <a href="https://mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Gemini-3.1-Pro-/" target="_blank" rel="noopener">Open full page</a>
+          <button type="button" data-view="gemini">Preview here</button>
+        </div>
+      </article>
+
+      <article class="experiment-card" data-id="friction" data-category="friction" style="--accent:#b36a1f; --wash:#fff7e8;">
+        <button type="button" class="tile-button" aria-pressed="false">
+          <span class="card-topline">
+            <span>Reading process</span>
+            <span>Tracker</span>
+          </span>
+          <span class="tile-visual marker" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </span>
+          <strong>Reading Friction Tracker</strong>
+          <span class="card-copy">An activity for marking confusion, agreement, skepticism, connection, importance, and productive difficulty.</span>
+        </button>
+        <div class="card-actions">
+          <a href="https://mwatkins03-netizen.github.io/Reading-Friction-Tracker/" target="_blank" rel="noopener">Open full page</a>
+          <button type="button" data-view="friction">Preview here</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="viewer-section" id="viewer" aria-labelledby="viewer-title">
+      <div class="viewer-copy">
+        <p class="eyebrow">Live viewer</p>
+        <h2 id="viewer-title">Claude 5 Mythos synthesis connection chart</h2>
+        <p id="viewer-description">A model-generated chart for tracing relationships among ideas, sources, claims, and conceptual patterns.</p>
+        <dl class="detail-list">
+          <div>
+            <dt>Focus</dt>
+            <dd id="viewer-focus">Synthesis and conceptual connection</dd>
+          </div>
+          <div>
+            <dt>Best used for</dt>
+            <dd id="viewer-use">Comparing how AI-generated reading supports frame evidence, inference, and relation-making.</dd>
+          </div>
+        </dl>
+        <a class="viewer-link" id="viewer-link" href="https://mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Claude-5-Mythos-/" target="_blank" rel="noopener">Open selected experiment</a>
+      </div>
+
+      <div class="viewer-frame">
+        <div class="browser-bar" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <p id="viewer-url">mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Claude-5-Mythos-/</p>
+        </div>
+        <iframe id="experiment-frame" title="Selected reading experiment preview" src="https://mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Claude-5-Mythos-/" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <section class="feedback-section" id="feedback" aria-labelledby="feedback-title">
+      <div class="feedback-copy">
+        <p class="eyebrow">Feedback</p>
+        <h2 id="feedback-title">Share what you notice.</h2>
+        <p>Use the options below to compose a direct email to Marc Watkins. Your email app will open with the feedback prefilled, so you can review it before sending.</p>
+      </div>
+
+      <form class="feedback-form" id="feedback-form">
+        <label>
+          Your name
+          <input type="text" id="feedback-name" name="name" autocomplete="name" placeholder="Optional">
+        </label>
+
+        <label>
+          Which activity?
+          <select id="feedback-activity" name="activity">
+            <option>Entire gallery</option>
+            <option>Claude 5 Mythos synthesis chart</option>
+            <option>Codex GPT-5.5 synthesis chart</option>
+            <option>Gemini 3.1 Pro synthesis chart</option>
+            <option>Reading Friction Tracker</option>
+          </select>
+        </label>
+
+        <fieldset>
+          <legend>Feedback options</legend>
+          <label><input type="checkbox" name="feedbackType" value="Useful for teaching"> Useful for teaching</label>
+          <label><input type="checkbox" name="feedbackType" value="Needs clearer instructions"> Needs clearer instructions</label>
+          <label><input type="checkbox" name="feedbackType" value="Prompted critical questions"> Prompted critical questions</label>
+          <label><input type="checkbox" name="feedbackType" value="Technical issue"> Technical issue</label>
+          <label><input type="checkbox" name="feedbackType" value="Suggestion for revision"> Suggestion for revision</label>
+        </fieldset>
+
+        <label>
+          Commentary
+          <textarea id="feedback-commentary" name="commentary" rows="7" placeholder="What worked, what confused you, what you would change, or how you might use it..."></textarea>
+        </label>
+
+        <button class="submit-button" type="submit">Compose email</button>
+        <p class="form-note" id="form-note" role="status" aria-live="polite">Feedback is sent through your email client to mwatkinspd@gmail.com.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Curated and attributed to <strong>Marc Watkins</strong>.</p>
+    <span class="ai-label">Transparent AI disclosure</span>
+  </footer>
+
+  <script>
+    const experiments = {
+      claude: {
+        title: "Claude 5 Mythos synthesis connection chart",
+        description: "A model-generated chart for tracing relationships among ideas, sources, claims, and conceptual patterns.",
+        focus: "Synthesis and conceptual connection",
+        use: "Comparing how AI-generated reading supports frame evidence, inference, and relation-making.",
+        url: "https://mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Claude-5-Mythos-/"
+      },
+      codex: {
+        title: "Codex GPT-5.5 synthesis connection chart",
+        description: "A comparison-ready experiment in how AI can organize interpretive connections for readers.",
+        focus: "AI-mediated synthesis and pattern recognition",
+        use: "Asking readers to compare how source relationships change when an AI system makes structure visible.",
+        url: "https://mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Codex-GPT-5.5-/"
+      },
+      gemini: {
+        title: "Gemini 3.1 Pro synthesis connection chart",
+        description: "A model-specific take on synthesis as a visible structure of reading, inference, and relation-making.",
+        focus: "Interpretive mapping across claims and ideas",
+        use: "Prompting discussion about what a connection chart reveals, flattens, overstates, or misses.",
+        url: "https://mwatkins03-netizen.github.io/Synthesis-Connection-Chart-Gemini-3.1-Pro-/"
+      },
+      friction: {
+        title: "Reading Friction Tracker",
+        description: "An activity for marking confusion, agreement, skepticism, connection, importance, and productive difficulty.",
+        focus: "Metacognitive reading and reflective annotation",
+        use: "Helping readers slow down, name friction, and convert difficulty into evidence for discussion.",
+        url: "https://mwatkins03-netizen.github.io/Reading-Friction-Tracker/"
+      }
+    };
+
+    const cards = Array.from(document.querySelectorAll(".experiment-card"));
+    const frame = document.querySelector("#experiment-frame");
+    const viewerTitle = document.querySelector("#viewer-title");
+    const viewerDescription = document.querySelector("#viewer-description");
+    const viewerFocus = document.querySelector("#viewer-focus");
+    const viewerUse = document.querySelector("#viewer-use");
+    const viewerLink = document.querySelector("#viewer-link");
+    const viewerUrl = document.querySelector("#viewer-url");
+
+    function selectExperiment(id, shouldScroll = true) {
+      const experiment = experiments[id];
+      if (!experiment) return;
+
+      cards.forEach((card) => {
+        const selected = card.dataset.id === id;
+        card.classList.toggle("selected", selected);
+        card.querySelector(".tile-button").setAttribute("aria-pressed", String(selected));
+      });
+
+      viewerTitle.textContent = experiment.title;
+      viewerDescription.textContent = experiment.description;
+      viewerFocus.textContent = experiment.focus;
+      viewerUse.textContent = experiment.use;
+      viewerLink.href = experiment.url;
+      frame.src = experiment.url;
+      viewerUrl.textContent = experiment.url.replace("https://", "");
+
+      if (shouldScroll) {
+        document.querySelector("#viewer").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    cards.forEach((card) => {
+      card.querySelector(".tile-button").addEventListener("click", () => selectExperiment(card.dataset.id));
+      card.querySelector("[data-view]").addEventListener("click", () => selectExperiment(card.dataset.id));
+    });
+
+    document.querySelectorAll(".filter-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const filter = button.dataset.filter;
+        document.querySelectorAll(".filter-button").forEach((item) => item.classList.toggle("active", item === button));
+        cards.forEach((card) => {
+          card.hidden = filter !== "all" && card.dataset.category !== filter;
+        });
+      });
+    });
+
+    document.querySelector("#feedback-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const name = document.querySelector("#feedback-name").value.trim() || "Anonymous";
+      const activity = document.querySelector("#feedback-activity").value;
+      const commentary = document.querySelector("#feedback-commentary").value.trim();
+      const checked = Array.from(document.querySelectorAll("input[name='feedbackType']:checked")).map((item) => item.value);
+      const options = checked.length ? checked.join(", ") : "No options selected";
+
+      const subject = `Reading experiment feedback: ${activity}`;
+      const body = [
+        `Name: ${name}`,
+        `Activity: ${activity}`,
+        `Feedback options: ${options}`,
+        "",
+        "Commentary:",
+        commentary || "(No commentary added.)",
+        "",
+        "Sent from the AI Reading Experiments Gallery."
+      ].join("\n");
+
+      window.location.href = `mailto:mwatkinspd@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      document.querySelector("#form-note").textContent = "Opening your email app with a prefilled message to mwatkinspd@gmail.com.";
+    });
+  </script>
+</body>
+</html>
